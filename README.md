@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/253b7797-7f4c-4556-8d21-0220847100e3
 
 A native macOS app for reading and listening to English EPUBs and text-based PDFs. Narration runs locally on your Mac.
 
-This repository hosts downloadable releases and the signed update feed. The application’s source repository is private.
+This repository hosts releases 0.1.1–0.1.4 and the update feed those versions read. The app is now open source (MIT) at [khantseithu/letshearit](https://github.com/khantseithu/letshearit), where new releases are published.
 
 ## Download
 
